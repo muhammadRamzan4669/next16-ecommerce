@@ -1,8 +1,11 @@
+import type { Metadata } from "next";
+import { redirect } from "next/navigation";
+
+export const metadata: Metadata = {
+  title: "Products",
+  description: "Browse our collection of products.",
+};
+
 export default function ProductsPage() {
-  return (
-    <>
-      <h1>Products</h1>
-      <h2>Products Here</h2>
-    </>
-  );
+  redirect("/");
 }
