@@ -12,7 +12,7 @@ import {
 
 export default function ProductCard({ product }: { product: Product }) {
   return (
-    <Card className="overflow-hidden ">
+    <Card className="overflow-hidden pt-0">
       <div className="p-4">
         <div className="relative aspect-video rounded-xl bg-muted">
           {product.image && (
