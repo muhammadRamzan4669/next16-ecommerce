@@ -52,7 +52,12 @@ export default function NotFound() {
                 Go Home
               </Link>
             </Button>
-            <Button asChild variant="outline" size="lg" className="group min-w-[160px]">
+            <Button
+              asChild
+              variant="outline"
+              size="lg"
+              className="group min-w-[160px]"
+            >
               <Link href="/">
                 <ShoppingBag className="mr-2 transition-transform group-hover:scale-110" />
                 Browse Products
@@ -62,12 +67,7 @@ export default function NotFound() {
 
           {/* Back Button */}
           <div className="pt-4">
-            <Button
-              asChild
-              variant="ghost"
-              size="sm"
-              className="group"
-            >
+            <Button asChild variant="ghost" size="sm" className="group">
               <Link href="/">
                 <ArrowLeft className="mr-2 size-4 transition-transform group-hover:-translate-x-1" />
                 Return to Home
@@ -88,4 +88,3 @@ export default function NotFound() {
     </main>
   );
 }
-

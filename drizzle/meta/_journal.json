@@ -29,6 +29,13 @@
       "when": 1765652929609,
       "tag": "0003_flat_red_skull",
       "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1765779761597,
+      "tag": "0004_mighty_valkyrie",
+      "breakpoints": true
     }
   ]
 }

@@ -1,0 +1,28 @@
+<svg preserveAspectRatio="none" width="100%" height="100%" overflow="visible" style="display: block;" viewBox="0 0 66 49" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Badge" filter="url(#filter0_dd_0_10)">
+<rect x="10" y="5" width="46.6143" height="30.0304" rx="5.37857" fill="var(--fill-0, white)"/>
+<rect x="9.88795" y="4.88795" width="46.8384" height="30.2545" rx="5.49062" stroke="var(--stroke-0, #D6DCE5)" stroke-width="0.224107"/>
+<g id="Mastercard">
+<path d="M36.6556 13.8484H29.7923V26.1819H36.6556V13.8484Z" fill="#FF5F00"/>
+<path d="M30.2281 20.0151C30.2271 18.8273 30.4962 17.6548 31.0153 16.5864C31.5343 15.518 32.2896 14.5817 33.224 13.8484C32.0669 12.9389 30.6772 12.3732 29.2138 12.2162C27.7505 12.0591 26.2724 12.3169 24.9487 12.9602C23.6249 13.6034 22.5088 14.6061 21.7279 15.8537C20.9471 17.1013 20.533 18.5434 20.533 20.0151C20.533 21.4869 20.9471 22.929 21.7279 24.1766C22.5088 25.4241 23.6249 26.4269 24.9487 27.0701C26.2724 27.7133 27.7505 27.9712 29.2138 27.8141C30.6772 27.657 32.0669 27.0914 33.224 26.1819C32.2896 25.4485 31.5343 24.5122 31.0153 23.4438C30.4962 22.3754 30.2271 21.2029 30.2281 20.0151Z" fill="#EB001B"/>
+<path d="M45.9146 20.0151C45.9146 21.4869 45.5006 22.929 44.7198 24.1765C43.939 25.4241 42.8229 26.4268 41.4992 27.0701C40.1754 27.7133 38.6974 27.9712 37.2341 27.8141C35.7707 27.657 34.3811 27.0914 33.224 26.1819C34.1576 25.4478 34.9123 24.5113 35.4312 23.4431C35.9502 22.3749 36.2198 21.2028 36.2198 20.0151C36.2198 18.8275 35.9502 17.6554 35.4312 16.5872C34.9123 15.5189 34.1576 14.5825 33.224 13.8484C34.3811 12.9389 35.7707 12.3732 37.2341 12.2162C38.6974 12.0591 40.1754 12.3169 41.4992 12.9602C42.8229 13.6034 43.939 14.6062 44.7198 15.8537C45.5006 17.1013 45.9146 18.5434 45.9146 20.0151Z" fill="var(--fill-0, #F79E1B)"/>
+<path d="M45.1662 24.8756V24.6231H45.268V24.5716H45.0087V24.6231H45.1106V24.8756H45.1662ZM45.6696 24.8756V24.5711H45.5902L45.4987 24.7805L45.4073 24.5711H45.3278V24.8756H45.3839V24.6459L45.4696 24.8439H45.5278L45.6136 24.6454V24.8756H45.6696Z" fill="var(--fill-0, #F79E1B)"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_dd_0_10" x="0.811607" y="0.29375" width="64.9911" height="48.4071" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="0.448214"/>
+<feGaussianBlur stdDeviation="2.24107"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.717647 0 0 0 0 0.717647 0 0 0 0 0.717647 0 0 0 0.08 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_0_10"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="4.48214"/>
+<feGaussianBlur stdDeviation="4.48214"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.717647 0 0 0 0 0.717647 0 0 0 0 0.717647 0 0 0 0.08 0"/>
+<feBlend mode="normal" in2="effect1_dropShadow_0_10" result="effect2_dropShadow_0_10"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect2_dropShadow_0_10" result="shape"/>
+</filter>
+</defs>
+</svg>
